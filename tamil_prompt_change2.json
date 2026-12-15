@@ -1,0 +1,42 @@
+{
+
+"Subject": {
+"main_focus": "An intense, dust-kicking traditional rural Tamil Kabaddi (kabadi) match in progress during a village Pongal tournament.",
+"players": {
+"raider": "An athletic, barefoot young Tamil village man from the green-and-yellow team on the left side of the court, springing forward with a powerful leap and midair backward roll, escaping the defenders and landing safely beyond their grip while chanting.",
+"defenders_anti_raiders": "A tight chain of barefoot rural defenders from the red-and-white team on the right side of the court, lunging in unison and reaching low to tackle the raider, but missing as he vaults and rolls over their extended arms, with fine brown clay dust swirling around their bare feet and knees.",
+"officials_referees": "Village elders and local sports coordinators in white dhotis (veshtis) with towels (thundu) on their shoulders, standing near the boundary line with whistles and clipboards, watching the play intently."
+},
+"spectators": "Crowds of Tamil village residents of all ages packing the sidelines—elders in white veshtis and shirts, youth cheering with raised arms and holding fresh sugarcane stalks in their hands, women in vibrant festive sarees holding sugarcane, and children perched on tractor trailers, rustic wooden benches, and sitting on the roots of a massive banyan tree.",
+"festive_details": "In the background and sidelines: freshly harvested sugarcane stalks (karumbu) tied in bundles, festive Pongal banners in Tamil script reading 'தைப்பொங்கல் கபடி போட்டி' (Thai Pongal Kabaddi Tournament), banana leaf decorations, and yellow marigold garlands."
+},
+"Composition": {
+"camera_angle": "Close-up side profile shot focused on the raider, positioned just outside the right side of the boundary line and tracking his jump and roll while keeping the centerline and defenders partially visible.",
+"framing": "Tight cinematic framing of the raider's upper body and legs during the escape, with the green-and-yellow teammates on the left and red-and-white defenders on the right for clear team separation.",
+"depth_of_field": "Shallow depth of field, keeping the raider tack-sharp with crisp facial expression and motion while the dust, defenders, and cheering spectators remain softly blurred in the background.",
+"aspect_ratio": "16:9"
+},
+"Action": {
+"primary_motion": "The athletic raider launches into a sudden jump, performs a controlled midair roll over the defenders' extended arms, twists his body to clear their grip, and lands in a rolling escape on the other side while kicking up fine dirt and dust.",
+"crowd_reaction": "Enthusiastic spectators leaning forward, raising fists, cheering, shouting, and clapping; children jumping on makeshift spectator stands; an announcer on a horn loudspeaker system speaking into a microphone near a makeshift scoring table.",
+"festive_activity": "In the distant festival background, villagers are decorating the area with banana leaves and marigold garlands, adding to the vibrant festive atmosphere."
+},
+"Location": {
+"setting": "Authentic rural Tamil Nadu village setting",
+"trees": "Large banyan and neem trees with broad green canopies surrounding the kabaddi court and village festival grounds",
+"surroundings": "Traditional village houses, dusty clay paths, banana plants, harvested fields, tractor trailers, and rustic wooden spectator seating",
+"people": "Local villagers gathered around the court, with men, women, and children holding fresh sugarcane stalks in their hands during the Pongal celebration"
+},
+"Aesthetic": {
+"style": "Premium cinematic village sports photography",
+"image_quality": "Ultra-detailed, high-end 8K, photorealistic, sharp action, natural skin textures, cinematic color grading, polished commercial finish",
+"dust": "Fine warm brown dust suspended in the air, illuminated by sunlight and swirling naturally around the players' feet and action",
+"color_palette": "Warm golden-hour tones, rich earthy browns, vibrant green and red team colors, and softly saturated festive accents",
+"lighting": "Warm directional evening sunlight with natural highlights, soft atmospheric haze, realistic shadows, and gentle rim light on the raider and defenders"
+},
+
+"Avoid": {
+  "pongal_pots": "Do not include any Pongal pots or clay cooking pots."
+}
+
+}

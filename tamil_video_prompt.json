@@ -1,0 +1,67 @@
+{
+  "Subject": {
+    "main_focus": "A realistic, continuous-action rural Tamil Kabaddi raid at a village Pongal tournament, ending with a successful raider point and celebration.",
+    "players": {
+      "team_composition": {
+        "raiding_team_player_count": 7,
+        "defending_team_player_count": 7,
+        "active_raiders": 1,
+        "active_defenders": 7
+      },
+      "court_positions": "The entire raiding team in green-and-yellow jerseys remains together in the left half of the court before the raid. The entire defending team in red-and-white jerseys remains in the right half, with no defender stepping into the raiding team's half. The raider is the only player who enters the defending side.",
+      "raider": "One athletic, barefoot young Tamil village raider in a green-and-yellow sports vest and shorts. He starts beside his six teammates on the left court, begins the chant, accelerates toward the white center-line, touches a defender with his open hand, then uses a long jump to clear their attempted chain tackle and returns safely to the left side.",
+      "defenders_anti_raiders": "Seven barefoot rural defenders in red-and-white team jerseys positioned on the right court. They watch the raider closely, spread and react legally, form a short chain with raised arms, and try to encircle or stop him without crossing the center-line.",
+      "officials_referees": "Village referees and local sports coordinators in white dhotis (veshtis) remain outside the white court boundary lines throughout the action. One referee stands beside the touchline, watches the touch and return, and raises one finger only after the raider safely rejoins the green-and-yellow team side."
+    },
+    "spectators": "Tamil village residents of all ages packed along both sidelines, leaning forward and reacting naturally to each stage of the raid. Elders in white veshtis and shirts, youth in raised-arm celebration, women in vibrant sarees holding sugarcane, and children on rustic benches and tractor trailers.",
+    "festive_details": "Fresh sugarcane bundles, Pongal tournament banners in Tamil script reading 'தைப்பொங்கல் கபடி போட்டி', banana leaf decorations, marigold garlands, and bunting surrounding the village court."
+  },
+  "Composition": {
+    "camera_angle": "Low-angle, dynamic mid-wide sports shot tracking parallel to the center-line. The camera follows the raider from the left side into the right side, then pivots slightly to follow his return and final celebration.",
+    "framing": "Keep all 14 players visible and physically separated into their correct halves, with the raider on the left to begin, the defenders on the right, the center-line clearly visible, and a natural amount of empty court around the action.",
+    "depth_of_field": "Medium depth of field, keeping the raider and defending chain tack-sharp while crowd and festival details remain softly detailed in the background.",
+    "aspect_ratio": "16:9"
+  },
+  "Action": {
+    "sequence": [
+      "Start: a referee signals the raid. The green-and-yellow raider stands in the left half while the six other raiding players stay behind him. The seven red-and-white defenders remain in the right half in a loose defensive formation.",
+      "Raid entry: the raider runs forward with a low explosive stance, clearly chanting kabaddi with each breath, and crosses the white center-line once into the defenders' right half.",
+      "Touch: before momentum slows, the raider reaches out and makes clear, unambiguous fingertip or palm contact with one defender's shoulder or vest; that defender immediately recoils and joins the tackle attempt.",
+      "Defence: the defenders remain on their right-side court, form a compact chain, and try to surround the raider, grab his waist or legs, and prevent his return. Their hands and feet stay realistic and coordinated, with no teleported movement or impossible extra limbs.",
+      "Jump escape: the raider plants one foot, performs a powerful low-to-high leap, extends both arms or jumps over the nearest two defenders' tackle line, and lands beyond their reaching hands while keeping his body above the clay court.",
+      "Safe return: the raider runs or jumps back across the center-line with both feet over or through the correct return space, reaches the left green-and-yellow half completely, rejoins his six teammates, and stands beside them to receive the point.",
+      "Point and celebration: immediately after the successful touch and safe return, the referee standing outside the court raises one finger and the green-and-yellow scoreboard adds one point. The raider turns toward his teammates and joins them on the left court side for celebration: he raises both fists, smiles, jumps, and receives hugs and high-fives while the crowd cheers and claps. The defenders remain on the right side and watch the celebration."
+    ],
+    "timing": "Use realistic kabaddi pacing: a short stance, 2 seconds of forward acceleration, 3 to 5 seconds of touch-and-defence action, one decisive jump, and a brief return-and-celebration finish.",
+    "crowd_reaction": "Spectators react in sequence: silence and lean forward during the raid, gasp or shout during the tackle attempt, erupt only after the raider safely returns, and celebrate after the referee confirms the point.",
+    "festive_activity": "Subtle festival activity remains in the distant background, including sugarcane bundles and marigold decorations, without interfering with the court or the raid."
+  },
+  "Motion": {
+    "raider_action": "Natural human biomechanics only: one continuous acceleration, believable touch-arm reach, firm foot plant before the jump, airborne body at one clear apex, dust from the foot plant and landing, and a controlled safe return.",
+    "defender_action": "Realistic defensive reactions with synchronized steps and arm movements, temporary chain formation, falling or lunging only for a tackle, and immediate recovery when the raider escapes.",
+    "point_result": "A single valid touch and successful return earn exactly one point for the raiding team. The referee remains outside the court, raises one finger, and the scoreboard updates only after the raider has fully returned to the green-and-yellow team side.",
+    "winning_joy": "Genuine post-point emotion on the raiding team's left side: the raider raises both fists, teammates embrace and slap hands, defenders remain in the right half and show disappointment but stay fair, and the crowd erupts in synchronized applause."
+  },
+  "Location": {
+    "setting": "Authentic rural Tamil Nadu village during a Thai Pongal kabaddi tournament",
+    "court": "A rectangular open-air clay kabaddi court with clear white lime boundary lines, baulk lines, bonus line, and a crisp white center-line dividing left and right team halves.",
+    "trees": "Large banyan and neem trees with broad green canopies surrounding the court and festival grounds.",
+    "surroundings": "Traditional village houses, dusty clay paths, banana plants, harvested fields, tractor trailers, and rustic wooden spectator seating.",
+    "people": "Local villagers, officials, and players wearing natural fabrics and period-appropriate everyday clothing."
+  },
+  "Aesthetic": {
+    "style": "Premium cinematic village sports realism",
+    "image_quality": "Ultra-detailed, high-end 8K, photorealistic, sharp action, natural skin textures, correct proportions, cinematic color grading, stable cloth and hair motion.",
+    "dust": "Fine warm brown dust rising naturally from the raider's foot plant and landing, while no dust or debris obscures the touch or safe return.",
+    "color_palette": "Warm golden-hour tones, rich earthy clay browns, vibrant green-and-yellow raiders, red-and-white defenders, and softly saturated festive accents.",
+    "lighting": "Warm directional evening sunlight with natural highlights, soft atmospheric haze, realistic shadows, and gentle rim light on the raider and defenders."
+  },
+  "Avoid": {
+    "pongal_pots": "Do not include Pongal pots or clay cooking pots.",
+    "court_logic": "No defender starts or crosses into the raider's left half; no raider starts in the defenders' right half; no two simultaneous raids; no teleporting; no floating jump; no duplicated or missing players.",
+    "anatomy": "No extra arms, extra legs, distorted hands, merged players, impossible joint bends, stretched limbs, or malformed faces.",
+    "ambiguous_score": "Do not show the point before the defender is touched and the raider has completed a safe return to the green-and-yellow team side.",
+    "referee_position": "No referee, official, or non-player enters the court. All referees remain completely outside the white boundary lines and only raise signals from their sideline positions.",
+    "text_errors": "Avoid misspelled words, random scoreboard numbers, distorted banners, or unreadable Tamil lettering."
+  }
+}
